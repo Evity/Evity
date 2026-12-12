@@ -20,7 +20,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/steam-mobile.svg">
-  <img src="assets/steam.svg" width="840" alt="Steam 最近两周 13.1 小时。Black Mesa：两周 10.0 小时，累计 22.2 小时；Street Fighter™ 6：两周 1.6 小时，累计 228.3 小时；雀魂麻将(MahjongSoul)：两周 0.8 小时，累计 387.1 小时">
+  <img src="assets/steam.svg" width="840" alt="Steam 最近两周 13.2 小时。Black Mesa：两周 10.1 小时，累计 22.2 小时；Street Fighter™ 6：两周 1.6 小时，累计 228.3 小时；雀魂麻将(MahjongSoul)：两周 0.8 小时，累计 387.1 小时">
 </picture>
 
 <!-- PROFILE:START -->
@@ -29,7 +29,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/culture-mobile.svg">
-  <img src="assets/culture.svg" width="840" alt="豆瓣最近收藏：目击者约瑟芬，看过 · 还行 · 2026-12-05；泥面人，看过 · 力荐 · 2026-11-28；蜘蛛侠：崭新之日，看过 · 力荐 · 2026-11-19。QQ 音乐听歌历史：尚未接入">
+  <img src="assets/culture.svg" width="840" alt="豆瓣最近收藏：暂时无法获取数据。QQ 音乐听歌历史：尚未接入">
 </picture>
 
 [豆瓣主页](https://www.douban.com/people/Evity/)
