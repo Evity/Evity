@@ -20,7 +20,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/steam-mobile.svg">
-  <img src="assets/steam.svg" width="840" alt="Steam 最近两周 7.7 小时。Black Mesa：两周 4.5 小时，累计 23.5 小时；Street Fighter™ 6：两周 2.5 小时，累计 229.3 小时；Persona 5 Royal：两周 0.5 小时，累计 32.1 小时">
+  <img src="assets/steam.svg" width="840" alt="Steam 最近两周 9.7 小时。Black Mesa：两周 4.5 小时，累计 23.5 小时；Street Fighter™ 6：两周 3.0 小时，累计 229.8 小时；inZOI：两周 1.6 小时，累计 4.7 小时">
 </picture>
 
 <!-- PROFILE:START -->
