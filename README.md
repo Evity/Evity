@@ -20,7 +20,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/steam-mobile.svg">
-  <img src="assets/steam.svg" width="840" alt="Steam 最近两周 9.9 小时。inZOI：两周 5.0 小时，累计 8.2 小时；Street Fighter™ 6：两周 2.1 小时，累计 230.4 小时；Baldur&apos;s Gate 3：两周 1.4 小时，累计 95.3 小时">
+  <img src="assets/steam.svg" width="840" alt="Steam 最近两周 13.9 小时。inZOI：两周 9.1 小时，累计 12.2 小时；Street Fighter™ 6：两周 2.1 小时，累计 230.4 小时；Baldur&apos;s Gate 3：两周 1.4 小时，累计 95.3 小时">
 </picture>
 
 <!-- PROFILE:START -->
@@ -29,7 +29,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/culture-mobile.svg">
-  <img src="assets/culture.svg" width="840" alt="豆瓣最近收藏：暂时无法获取数据。QQ 音乐听歌历史：尚未接入">
+  <img src="assets/culture.svg" width="840" alt="豆瓣最近收藏：复仇者联盟5，看过 · 较差 · 2026-12-16；目击者约瑟芬，看过 · 还行 · 2026-12-05；泥面人，看过 · 力荐 · 2026-11-28。QQ 音乐听歌历史：尚未接入">
 </picture>
 
 [豆瓣主页](https://www.douban.com/people/Evity/)
