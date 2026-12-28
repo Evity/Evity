@@ -11,7 +11,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/github-mobile.svg">
-  <img src="assets/github.svg" width="840" alt="GitHub：10 个公开仓库，6 位关注者，非 Fork 仓库 0 Stars。最近更新：Gosling、dotfiles、GList">
+  <img src="assets/github.svg" width="840" alt="GitHub：11 个公开仓库，6 位关注者，非 Fork 仓库 0 Stars。最近更新：GrammyNominations、Gosling、dotfiles">
 </picture>
 
 ### Steam
