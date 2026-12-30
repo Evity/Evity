@@ -20,7 +20,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/steam-mobile.svg">
-  <img src="assets/steam.svg" width="840" alt="Steam 最近两周 18.2 小时。inZOI：两周 14.8 小时，累计 17.9 小时；Street Fighter™ 6：两周 1.9 小时，累计 230.4 小时；Baldur&apos;s Gate 3：两周 1.4 小时，累计 95.3 小时">
+  <img src="assets/steam.svg" width="840" alt="Steam 最近两周 18.1 小时。inZOI：两周 14.8 小时，累计 17.9 小时；Street Fighter™ 6：两周 1.9 小时，累计 230.4 小时；Baldur&apos;s Gate 3：两周 1.4 小时，累计 95.3 小时">
 </picture>
 
 <!-- PROFILE:START -->
